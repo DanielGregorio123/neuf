@@ -1,0 +1,60 @@
+.cardlist {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cardlist__header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.cardlist__tabs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.cardlist__tab {
+  border: none;
+  background: #eef1f7;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.cardlist__tab.is-active {
+  background: #111111;
+  color: #ffffff;
+  box-shadow: 0 10px 20px rgba(17, 17, 17, 0.18);
+}
+
+.cardlist__tab:hover {
+  background: #e0e6f2;
+}
+
+.cardlist__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 600px) {
+  .cardlist__grid {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (min-width: 1000px) {
+  .cardlist__grid {
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+  }
+}

@@ -1,0 +1,40 @@
+.info-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.info-strip__card {
+  background: #ffffff;
+  border: 1px solid #e9edf4;
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  box-shadow: 0 10px 20px rgba(17, 17, 17, 0.06);
+}
+
+.info-strip__icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #111111, #2b2b2b);
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  font-size: 12px;
+  box-shadow: 0 8px 16px rgba(17, 17, 17, 0.15);
+}
+
+.info-strip__title {
+  margin: 0;
+  font-weight: 600;
+}
+
+.info-strip__text {
+  margin: 4px 0 0 0;
+  color: #5a5a5a;
+  font-size: 13px;
+  line-height: 1.5;
+}

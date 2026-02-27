@@ -1,0 +1,26 @@
+.icon-button {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid #e3e7f0;
+  background: #f8f9fc;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.icon-button__icon {
+  font-size: 16px;
+}
+
+.icon-button:hover {
+  transform: translateY(-1px);
+  border-color: #111111;
+  box-shadow: 0 8px 16px rgba(17, 17, 17, 0.1);
+}
+
+.icon-button:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 10px rgba(17, 17, 17, 0.12);
+}

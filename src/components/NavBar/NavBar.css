@@ -1,0 +1,102 @@
+.nav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 14px 0 6px;
+}
+
+.nav__brand {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  width: 100%;
+  justify-content: center;
+}
+
+.nav__logo-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #111111, #2c2c2c);
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  box-shadow: 0 10px 20px rgba(17, 17, 17, 0.2);
+  overflow: hidden;
+}
+
+.nav__logo-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.nav__title {
+  font-weight: 700;
+  font-size: 16px;
+  margin: 0;
+}
+
+.nav__subtitle {
+  font-size: 12px;
+  margin: 0;
+  color: #7b7b7b;
+}
+
+.nav__links {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.nav__link {
+  background: transparent;
+  border: none;
+  font-size: 13px;
+  font-weight: 600;
+  color: #2a2a2a;
+  cursor: pointer;
+  padding: 6px 8px;
+  border-radius: 6px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.nav__link:hover {
+  background: #eceff6;
+  color: #111111;
+}
+
+.nav__actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  width: 100%;
+}
+
+@media (min-width: 900px) {
+  .nav {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+  .nav__actions {
+    align-self: center;
+    width: auto;
+  }
+
+  .nav__brand {
+    width: auto;
+    justify-content: flex-start;
+  }
+
+  .nav__links {
+    justify-content: flex-start;
+    gap: 16px;
+  }
+}

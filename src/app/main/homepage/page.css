@@ -1,0 +1,31 @@
+.page {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 18px 16px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.page__content {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+@media (min-width: 600px) {
+  .page {
+    padding: 24px 20px 32px;
+  }
+}
+
+@media (min-width: 900px) {
+  .page {
+    padding: 28px 24px 40px;
+    gap: 32px;
+  }
+
+  .page__content {
+    gap: 36px;
+  }
+}

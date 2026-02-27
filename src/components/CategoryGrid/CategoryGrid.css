@@ -1,0 +1,17 @@
+.category-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.category-grid__aside {
+  display: grid;
+  gap: 16px;
+}
+
+@media (min-width: 1000px) {
+  .category-grid {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: 20px;
+  }
+}

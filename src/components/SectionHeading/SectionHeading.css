@@ -1,0 +1,17 @@
+.section-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.section-heading__title {
+  margin: 0;
+  font-size: clamp(20px, 2.4vw, 30px);
+  color: #111827;
+}
+
+.section-heading__subtitle {
+  margin: 0;
+  color: #5b5b5b;
+  font-size: 14px;
+}
