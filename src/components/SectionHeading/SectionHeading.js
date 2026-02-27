@@ -1,9 +1,5 @@
 import './SectionHeading.css';
 
-// SectionHeading is a small title block with optional helper text.
-// Props:
-// - title: main heading text
-// - subtitle: short line of descriptive text
 const SectionHeading = ({ title, subtitle }) => {
   return (
     <div className="section-heading">

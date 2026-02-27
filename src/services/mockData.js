@@ -1,5 +1,5 @@
-// Mock data sits in services to mimic future API responses.
-// Keeping data here makes UI components small and easy to scan.
+import brandLogo from '../1d93cfae-3c25-4f6f-9529-543c889e064d-removebg-preview.png';
+
 export const navLinks = [
   { id: 'home', label: 'Home' },
   { id: 'shop', label: 'Shop' },
@@ -12,8 +12,7 @@ export const navLinks = [
 export const brand = {
   name: 'Neuf',
   tagline: 'The New Standard in Laptops.',
-  logo:
-    'https://images-cdn.ubuy.co.in/662f9d78e765c07f8c0ba4af-asus-rog-strix-g18-18-240hz-laptop-1tb.jpg'
+  logo: brandLogo
 };
 
 export const heroStats = [

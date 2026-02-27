@@ -8,12 +8,13 @@ import Button from '../Button/Button';
 // - buttonLabel: CTA text
 // - size: "large" or "small" to adjust layout
 const CategoryCard = ({ title, description, buttonLabel, size, image }) => {
+  const isPrimaryAction = buttonLabel?.toLowerCase() === 'shop now';
   return (
     <article className={`category-card category-card--${size}`}>
       <div className="category-card__content">
         <h3 className="category-card__title">{title}</h3>
         <p className="category-card__text">{description}</p>
-        <Button label={buttonLabel} variant="ghost" size="sm" onClick={() => {}} />
+        <Button label={buttonLabel} variant={isPrimaryAction ? 'primary' : 'ghost'} size="sm" onClick={() => {}} />
       </div>
       <div className="category-card__image">
         {image ? <img src={image} alt={title} /> : null}

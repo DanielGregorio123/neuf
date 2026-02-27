@@ -20,23 +20,26 @@
 
 .cardlist__tab {
   border: none;
-  background: #eef1f7;
+  background: var(--color-surface);
   padding: 8px 16px;
   border-radius: 999px;
   font-size: 12px;
   font-weight: 600;
   cursor: pointer;
   transition: background 0.2s ease, color 0.2s ease;
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
 }
 
 .cardlist__tab.is-active {
-  background: #111111;
-  color: #ffffff;
-  box-shadow: 0 10px 20px rgba(17, 17, 17, 0.18);
+  background: var(--color-primary);
+  color: #1a1e24;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.35);
 }
 
 .cardlist__tab:hover {
-  background: #e0e6f2;
+  background: var(--color-accent);
+  color: #1a1e24;
 }
 
 .cardlist__grid {
